@@ -1,4 +1,5 @@
-
-private const val DEFAULT_INTERSTITIAL_PLAY_ID = "ca-app-pub-3940256099942544/1033173712"
-private const val DEFAULT_INTERSTITIAL_GAMEOVER_ID = "ca-app-pub-3940256099942544/1033173712"
-private const val DEFAULT_REWARDED_ID = "ca-app-pub-3940256099942544/5224354917"
+{
+  "interstitial_play_id": "ca-app-pub-3940256099942544/1033173712",
+  "interstitial_gameover_id": "ca-app-pub-3940256099942544/1033173712",
+  "rewarded_id": "ca-app-pub-3940256099942544/5224354917"
+}
