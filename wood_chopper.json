@@ -2,9 +2,9 @@
   "isTesting": false,
   "adUnits": {
     "interstitial1": "1111111",
-    "rewarded1": "111111111",
-    "rewarded2": "111111111",
-    "rewarded3": "111111111"
+    "rewarded1": "ca-app-pub-3940256099942544/5224354917",
+    "rewarded2": "ca-app-pub-3940256099942544/5224354917",
+    "rewarded3": "ca-app-pub-3940256099942544/5224354917"
   },
   "rewardedCooldownSec": 180,
   "interstitialMinLevel": 2,
